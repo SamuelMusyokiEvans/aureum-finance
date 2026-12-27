@@ -1,0 +1,9 @@
+# Uploaded user receipts (keep .htaccess)
+storage/receipts/*
+!storage/receipts/.htaccess
+
+# Local environment & OS files
+.env
+.DS_Store
+Thumbs.db
+vendor/
